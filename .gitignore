@@ -1,0 +1,14 @@
+# Documentos internos: NO deben publicarse con el sitio.
+# El workflow de GitHub Pages sube todo el repositorio, así que lo que esté
+# acá listado queda fuera del commit y, por lo tanto, fuera de la web.
+# interno/estudio-mercado.html contiene listas de prospectos, precios de
+# proveedores y estrategia comercial: nada de eso es público.
+interno/
+
+# Exportaciones del estudio
+estudio-mercado-bioplast-*.json
+
+# Basura del sistema
+Thumbs.db
+desktop.ini
+.DS_Store

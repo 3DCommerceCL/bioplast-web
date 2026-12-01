@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Bioplast">
+  <title>Bioplast</title>
+  <!-- Cubo isométrico (la pieza) + hoja (el origen vegetal del PLA).
+       Reinterpretación vectorial del logo de las cotizaciones.
+       Reemplazar por la exportación oficial desde COTIZACIONES/BIOPLAST/cotizacion bioplast.ai -->
+  <g fill="none" stroke="#7FBF3F" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M50 6 88.1 28v44L50 94 11.9 72V28Z"/>
+  </g>
+  <g fill="none" stroke="#1E5B38" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M50 50 11.9 28M50 50l38.1-22M50 50v44" opacity=".28"/>
+    <path d="M50 72c-12-2-18-10-18-20 10-1 18 3 21 11"/>
+    <path d="M53 63c2-10 9-16 19-17 1 11-5 19-15 21"/>
+  </g>
+</svg>
