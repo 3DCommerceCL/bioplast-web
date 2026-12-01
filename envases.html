@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,10 +21,12 @@
 <link rel="canonical" href="https://bio-plast.cl/envases.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-bioplast.svg">
 <link rel="apple-touch-icon" href="assets/favicon-bioplast.svg">
+<meta name="theme-color" content="#0E2418">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles/bioplast.css">
 
 <script type="application/ld+json">
@@ -40,224 +42,183 @@
 }
 </script>
 </head>
-<body>
+<body class="pag-envases">
 <a class="skip" href="#main">Saltar al contenido</a>
 
 <header class="nav">
   <nav class="nav-in" aria-label="Principal">
-    <a class="nav-logo" href="index.html">
+    <a class="nav-logo" href="index.html" aria-label="Bioplast, inicio">
       <img src="assets/logo-bioplast.svg" alt="" width="34" height="34">
       <b>bioplast</b>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="fabricacion.html">Fabricación para empresas</a></li>
+      <li><a href="fabricacion.html">Fabricación</a></li>
       <li><a href="envases.html" aria-current="page">Envases y cubiertos</a></li>
       <li><a href="materiales.html">Materiales</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
 
-<section class="hero-page">
-  <div class="wrap">
-    <p class="eyebrow">Línea eco · Food service</p>
-    <h1>Envases y cubiertos de PLA, con cartón donde el cartón funciona mejor</h1>
-    <p class="lede">Para cafeterías, delivery, foodtrucks, catering, pastelerías y marcas de alimentos que necesitan salir del plástico convencional sin cambiar la forma en que trabajan.</p>
-    <div class="btn-row">
-      <a class="btn btn-leaf" href="cotizar.html">Pedir cotización</a>
-      <a class="btn btn-ghost" href="materiales.html">Qué es el PLA</a>
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Envases y cubiertos</span></nav>
+      <p class="eyebrow" data-anim>Línea eco · Food service</p>
+      <h1 data-anim style="--d:.08s">Envases y cubiertos de PLA, <em>con cartón donde el cartón funciona mejor.</em></h1>
+      <p class="lede" data-anim style="--d:.16s">Para cafeterías, delivery, foodtrucks, catering y marcas de alimentos que quieren salir del plástico convencional sin cambiar cómo trabajan.</p>
+      <div class="btn-row" data-anim style="--d:.24s">
+        <a class="btn btn-primary" href="cotizar.html?tipo=envases">Pedir cotización <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="materiales.html">Qué es el PLA</a>
+      </div>
     </div>
+    <div class="foto" data-anim="zoom" style="--d:.12s"><img src="assets/img/envases.webp" srcset="assets/img/envases-s.webp 800w, assets/img/envases.webp 1536w" sizes="(max-width: 820px) 100vw, 50vw" width="1536" height="1024" alt="Bowl de PLA con faja de cartón kraft y ensalada, junto a un vaso de postre y una cucharita de PLA" fetchpriority="high"><span class="ref">Imagen referencial</span></div>
   </div>
 </section>
 
 <!-- ── PRODUCTOS ── -->
-<section>
+<section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Qué producimos</p>
-      <h2>Piezas que ya entregas todos los días, en otro material</h2>
-      <p>Trabajamos por pedido: definimos contigo el formato, el tamaño y la marca, y producimos acá. No es un catálogo de importación donde eliges entre lo que llegó en el contenedor.</p>
+    <div class="split-head">
+      <div class="sec-head" data-anim>
+        <p class="eyebrow">Qué producimos</p>
+        <h2>Lo que ya entregas todos los días, <em>en otro material.</em></h2>
+      </div>
+      <p class="lede" data-anim style="max-width:42ch">Trabajamos por pedido: definimos contigo formato, tamaño y marca, y lo producimos acá. No es un catálogo de lo que llegó en el contenedor.</p>
     </div>
-    <div class="grid g3">
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M10 18h28l-3 22H13z"/><path d="M6 18h36"/><path d="M14 27h20" stroke-width="5" opacity=".35"/>
-        </svg>
-        <h3>Envases y bowls</h3>
-        <p>Recipientes rígidos de PLA para comida preparada, ensaladas, postres y delivery. Formato y capacidad definidos según lo que vendes.</p>
+    <div class="bento" data-stagger=".07">
+      <div class="b-foto b-2x2" data-anim>
+        <img src="assets/img/cucharitas.webp" srcset="assets/img/cucharitas-s.webp 800w, assets/img/cucharitas.webp 1024w" sizes="(max-width: 560px) 100vw, 50vw" width="1024" height="1024" alt="Cucharitas de PLA color hueso y salvia en abanico sobre papel kraft, junto a un helado de pistacho" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span>
+        <div class="txt"><h3>Cucharitas y cubiertos</h3><p>Para helados, postres, café y degustación. El producto de entrada: volumen alto, ticket bajo.</p></div>
       </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M14 40 28 24"/><path d="M28 24c4-6 11-10 14-6s-1 11-7 15c-4 3-8 2-9 0s-1-6 2-9Z"/>
-        </svg>
-        <h3>Cucharitas y cubiertos</h3>
-        <p>Cucharitas de PLA para helados, postres, café y degustación. El producto de entrada de la línea: volumen alto, ticket bajo.</p>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 7 0 0 1-18 0Z"/><path d="M8 20h8"/></svg></div><h3>Envases y bowls</h3><p>Recipientes rígidos para comida preparada, ensaladas, postres y delivery.</p></div>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M9 7v12M15 7v12"/></svg></div><h3>Bandejas y separadores</h3><p>Insertos para ordenar el producto dentro de una caja o una vitrina.</p></div>
+      <div class="b-foto b-2x1" data-anim>
+        <img src="assets/img/carton.webp" srcset="assets/img/carton-s.webp 800w, assets/img/carton.webp 1024w" sizes="(max-width: 560px) 100vw, 50vw" width="1024" height="1024" alt="Fajas y cajas de cartón kraft junto a envases de PLA color hueso" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span>
+        <div class="txt"><h3>Fajas y estuches de cartón</h3><p>La parte impresa y de marca: faja, manga, tapa o estuche. Ahí gana el cartón y sobra el plástico.</p></div>
       </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M8 16h32v24H8z"/><path d="M8 16l6-8h20l6 8"/><path d="M20 16v24"/>
-        </svg>
-        <h3>Bandejas y separadores</h3>
-        <p>Bandejas, insertos y separadores para ordenar el producto dentro de una caja o una vitrina.</p>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14.5 8 22l4-2.2 4 2.2-1-7.5"/></svg></div><h3>Con tu logo</h3><p>Impreso en el cartón o en relieve en la pieza de PLA, según el producto.</p></div>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div><h3>Formatos a medida</h3><p>Si tu producto no calza con ningún envase estándar, se diseña uno.</p></div>
+      <div class="card b-oscura b-2x1" data-anim>
+        <span class="tag tag-dark" style="align-self:flex-start">En preparación</span>
+        <h3 class="mt-s">Catálogo con medidas y precios</h3>
+        <p>Hoy cada formato se define en la cotización. Cuéntanos qué usas actualmente y te damos el equivalente.</p>
+        <a class="link-flecha" href="cotizar.html?tipo=envases">Pedir el equivalente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M6 14h36v8H6z"/><path d="M10 22v18h28V22"/><path d="M24 14v26"/>
-        </svg>
-        <h3>Fajas y estuches de cartón</h3>
-        <p>La parte impresa y de marca del producto: faja, manga, tapa o estuche. Es donde el cartón gana y el plástico sobra.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M12 20h24l-2 20H14z"/><path d="M18 20V12a6 6 0 0 1 12 0v8"/><circle cx="24" cy="30" r="4"/>
-        </svg>
-        <h3>Piezas con tu logo</h3>
-        <p>La marca puede ir impresa en el cartón o integrada en relieve en la pieza de PLA, según el producto.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M24 6v12M24 42V30"/><circle cx="24" cy="24" r="6"/><path d="M6 24h12M30 24h12"/>
-        </svg>
-        <h3>Formatos a medida</h3>
-        <p>Si tu producto no calza con ningún envase estándar del mercado, se diseña uno. Es la ventaja de fabricar en vez de importar.</p>
-      </div>
-    </div>
-
-    <div class="nota mt-m">
-      <p><strong>Catálogo con medidas y precios: en preparación.</strong> Hoy cada formato se define en la cotización, con la capacidad y las medidas que necesita tu producto. Escríbenos con lo que usas actualmente y te damos el equivalente.</p>
     </div>
   </div>
 </section>
 
 <!-- ── POR QUÉ ── -->
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Por qué cambiarse</p>
-      <h2>Tres razones, en orden de importancia real</h2>
+      <h2>Tres razones, <em>en orden de importancia real.</em></h2>
     </div>
-    <div class="grid g3">
-      <div class="card">
-        <span class="tag tag-food">Regulación</span>
-        <h3 class="mt-m">La ley apunta para allá</h3>
-        <p>La Ley 21.368 de plásticos de un solo uso restringe la entrega de cubiertos y utensilios plásticos desechables en locales de comida, y abre la puerta a materiales valorizables distintos del plástico o a plásticos certificados. Su reglamento y sus plazos finales siguen en discusión, pero la dirección está tomada.</p>
-      </div>
-      <div class="card">
-        <span class="tag tag-leaf">Marca</span>
-        <h3 class="mt-m">Tu cliente lo nota</h3>
-        <p>El envase es lo único de tu local que el cliente se lleva a la casa. Un envase de origen vegetal con tu marca impresa dice algo; una bandeja de poliestireno también, pero otra cosa.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Operación</span>
-        <h3 class="mt-m">Pides lo que vendes</h3>
-        <p>Al producirse acá no necesitas comprar un contenedor para acceder a un precio razonable, ni almacenar medio año de consumo en la bodega.</p>
-      </div>
+    <div class="grid g3" data-stagger=".1">
+      <div class="card card-kraft" data-anim><span class="num">01 · Regulación</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6.5a3 3 0 0 0 6 0zM19 7l-3 6.5a3 3 0 0 0 6 0z"/></svg></div><h3>La ley apunta para allá</h3><p>La Ley 21.368 restringe los cubiertos y utensilios plásticos desechables en locales de comida. Su reglamento y sus plazos finales siguen en discusión, pero la dirección está tomada.</p></div>
+      <div class="card card-kraft" data-anim><span class="num">02 · Marca</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Tu cliente lo nota</h3><p>El envase es lo único de tu local que el cliente se lleva a la casa. Uno de origen vegetal con tu marca dice algo.</p></div>
+      <div class="card card-kraft" data-anim><span class="num">03 · Operación</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Pides lo que vendes</h3><p>Sin comprar un contenedor para acceder a buen precio ni guardar medio año de consumo en bodega.</p></div>
     </div>
-
-    <div class="nota mt-m">
-      <p><strong>Sobre la certificación, con todas sus letras:</strong> el PLA que usamos es de origen vegetal y compostable en condiciones industriales, y tenemos las fichas técnicas y certificados del material a disposición. La certificación oficial de «plástico certificado» que define el reglamento chileno de la Ley 21.368 es un trámite distinto, que depende de ese reglamento. Cuando un cliente necesita cumplimiento normativo acreditado, se lo decimos claro y revisamos juntos en qué estado está cada documento.</p>
-    </div>
+    <div class="nota" data-anim><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><p><strong>Sobre la certificación, con todas sus letras:</strong> el PLA que usamos es de origen vegetal y compostable en condiciones industriales, con fichas y certificados del material a disposición. La certificación de «plástico certificado» que define el reglamento de la Ley 21.368 es un trámite distinto: si tu cliente necesita cumplimiento acreditado, revisamos juntos en qué estado está cada documento.</p></div>
   </div>
 </section>
 
 <!-- ── CÓMO SE PRODUCE ── -->
-<section>
+<section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Cómo se produce</p>
-      <h2>Partimos imprimiendo, escalamos inyectando</h2>
-      <p>Es el mismo criterio en las dos líneas: la impresión 3D permite tener el producto en tus manos rápido y sin molde; la inyección entra cuando el volumen lo justifica y baja fuerte el costo por unidad.</p>
+      <h2>Partimos imprimiendo, <em>escalamos inyectando.</em></h2>
     </div>
-    <div class="grid g2">
-      <div class="card">
-        <span class="tag">Serie corta</span>
-        <h3 class="mt-m">Impresión 3D</h3>
-        <p>Para las primeras unidades, las muestras para tu cliente, los formatos especiales y los pedidos chicos. Sin inversión en molde y con el diseño abierto a cambios.</p>
-        <ul>
-          <li>Prueba un formato nuevo sin comprometer capital</li>
-          <li>Cada tamaño distinto no suma costo de herramienta</li>
-        </ul>
+    <div class="grid g2" data-stagger=".12">
+      <div class="card card-foto" data-anim>
+        <div class="foto"><img src="assets/img/impresion.webp" srcset="assets/img/impresion-s.webp 800w, assets/img/impresion.webp 1536w" sizes="(max-width: 640px) 100vw, 50vw" width="1536" height="1024" alt="Boquilla de una impresora 3D depositando una capa de PLA" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
+        <div class="txt"><div class="tags"><span class="tag">Serie corta</span></div><h3>Impresión 3D</h3><p>Primeras unidades, muestras para tu cliente, formatos especiales y pedidos chicos. Sin molde y con el diseño abierto a cambios.</p></div>
       </div>
-      <div class="card">
-        <span class="tag">Volumen</span>
-        <h3 class="mt-m">Inyección</h3>
-        <p>Para cuando el consumo es estable y alto —que es el caso típico de las cucharitas—. Acabado parejo, superficie lisa y costo por unidad mucho más bajo.</p>
-        <ul>
-          <li>Se pasa a molde con el diseño ya validado</li>
-          <li>Es el proceso correcto para volúmenes de food service</li>
-        </ul>
+      <div class="card card-foto" data-anim>
+        <div class="foto molde" aria-hidden="true">
+          <svg viewBox="0 0 240 150" fill="none" stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round">
+            <g class="mitad-i"><rect x="20" y="22" width="96" height="96" rx="8" fill="#FFFDF8"/><path d="M116 48h-22a8 8 0 0 0-8 8v28a8 8 0 0 0 8 8h22" fill="#F2E6D3"/></g>
+            <g class="mitad-d"><rect x="124" y="22" width="96" height="96" rx="8" fill="#FFFDF8"/><path d="M124 48h22a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-22" fill="#F2E6D3"/></g>
+            <rect class="pieza" x="92" y="52" width="56" height="36" rx="8" fill="#EDE6D6"/>
+          </svg>
+        </div>
+        <div class="txt"><div class="tags"><span class="tag tag-dark">Volumen</span></div><h3>Inyección</h3><p>Para consumo estable y alto, como el de las cucharitas. Superficie lisa, acabado parejo y un costo por unidad mucho menor.</p></div>
       </div>
     </div>
-    <p class="muted mt-m">La elección del proceso también depende del contacto con alimentos: para producción en volumen de piezas que tocan comida, la inyección entrega una superficie lisa que la impresión por capas no da. Lo conversamos producto por producto.</p>
+    <div class="nota nota-verde" data-anim><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><p>Para piezas que tocan comida en volumen, la inyección entrega la superficie lisa que la impresión por capas no da. Lo conversamos producto por producto.</p></div>
   </div>
 </section>
 
 <!-- ── PARA QUIÉN ── -->
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Para quién</p>
-      <h2>Con quién trabajamos esta línea</h2>
+      <h2>Con quién trabajamos <em>esta línea.</em></h2>
     </div>
-    <div class="grid g4">
-      <div class="card card-soft"><h3>Cafeterías y heladerías</h3><p>Cucharitas, vasos y envases de porción con la marca del local.</p></div>
-      <div class="card card-soft"><h3>Delivery y foodtrucks</h3><p>Envases que aguanten el traslado y se vean bien al abrirse.</p></div>
-      <div class="card card-soft"><h3>Catering y eventos</h3><p>Pedidos puntuales, formatos especiales y volumen concentrado en una fecha.</p></div>
-      <div class="card card-soft"><h3>Marcas de alimentos</h3><p>Envase primario o secundario con diseño propio, no genérico de importación.</p></div>
+    <div class="grid g4" data-stagger>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M9 3v2M13 3v2"/></svg></div><h3>Cafeterías y heladerías</h3><p>Cucharitas, vasos y envases de porción con la marca del local.</p></div>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Delivery y foodtrucks</h3><p>Envases que aguantan el traslado y se ven bien al abrirse.</p></div>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Catering y eventos</h3><p>Pedidos puntuales y formatos especiales para una fecha.</p></div>
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Marcas de alimentos</h3><p>Envase primario o secundario con diseño propio, no genérico.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ── FAQ ── -->
-<section>
+<section class="sec-alt">
   <div class="wrap narrow">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Preguntas frecuentes</p>
-      <h2>Lo que hay que saber antes de pedir</h2>
+      <h2>Lo que hay que saber <em>antes de pedir.</em></h2>
     </div>
-    <div class="faq">
+    <div class="faq" data-anim>
       <details>
         <summary>¿El PLA sirve para comida caliente?</summary>
-        <p>El PLA tiene menor resistencia térmica que otros plásticos: se ablanda con temperaturas altas sostenidas. Para helados, postres fríos, ensaladas y comida tibia funciona bien; para líquidos muy calientes hay que revisar el caso y, a veces, resolverlo con cartón. Preferimos decirlo antes y no después.</p>
+        <div class="resp"><p>El PLA se ablanda con temperaturas altas sostenidas. Para helados, postres fríos, ensaladas y comida tibia funciona bien; para líquidos muy calientes hay que revisar el caso y, a veces, resolverlo con cartón. Preferimos decirlo antes y no después.</p></div>
       </details>
       <details>
         <summary>¿Es realmente compostable?</summary>
-        <p>En condiciones de compostaje industrial, sí. En una compostera casera o tirado en la calle, no: el PLA necesita temperatura y condiciones controladas para degradarse. Lo explicamos en detalle en la página de <a href="materiales.html">materiales</a>, incluyendo qué significa eso en Chile hoy.</p>
+        <div class="resp"><p>En condiciones de compostaje industrial, sí. En una compostera casera o tirado en la calle, no: necesita temperatura y condiciones controladas. Lo explicamos en <a href="materiales.html#fin-de-vida">materiales</a>, incluido qué significa eso en Chile hoy.</p></div>
       </details>
       <details>
         <summary>¿Cuál es el pedido mínimo?</summary>
-        <p>Depende del producto y del proceso. En impresión 3D se puede partir con cantidades chicas; en inyección el mínimo lo marca el volumen que amortiza el molde. Te damos el tramo concreto al cotizar.</p>
+        <div class="resp"><p>Depende del producto y del proceso. En impresión 3D se parte con cantidades chicas; en inyección el mínimo lo marca el volumen que amortiza el molde. Te damos el tramo concreto al cotizar.</p></div>
       </details>
       <details>
         <summary>¿Pueden llevar mi logo?</summary>
-        <p>Sí. Impreso en la parte de cartón o integrado en relieve en la pieza de PLA, según el producto y el volumen.</p>
+        <div class="resp"><p>Sí. Impreso en la parte de cartón o integrado en relieve en la pieza de PLA, según el producto y el volumen.</p></div>
       </details>
       <details>
         <summary>¿Tienen precios de lista?</summary>
-        <p>Todavía no publicamos lista de precios: cada formato se cotiza según medida, cantidad y personalización. Si nos dices qué usas hoy y cuánto consumes al mes, te damos el equivalente con precio.</p>
+        <div class="resp"><p>Todavía no: cada formato se cotiza según medida, cantidad y personalización. Si nos dices qué usas hoy y cuánto consumes al mes, te damos el equivalente con precio.</p></div>
       </details>
       <details>
         <summary>¿Despachan a regiones?</summary>
-        <p>Producimos en Santiago y coordinamos despacho. El costo de envío se cotiza aparte según destino y volumen.</p>
+        <div class="resp"><p>Producimos en Santiago y coordinamos el despacho. El envío se cotiza aparte según destino y volumen.</p></div>
       </details>
     </div>
   </div>
 </section>
 
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="cta">
-      <h2>Dinos qué usas hoy y te damos el equivalente</h2>
-      <p>Una foto del envase o cubierto actual y tu consumo mensual alcanzan para cotizarte.</p>
-      <div class="btn-row">
-        <a class="btn btn-leaf" href="cotizar.html">Pedir cotización</a>
-        <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <div class="cta on-dark" data-anim="zoom">
+      <div class="txt">
+        <p class="eyebrow">Cotización</p>
+        <h2>Dinos qué usas hoy <em>y te damos el equivalente.</em></h2>
+        <p>Una foto del envase o cubierto actual y tu consumo mensual alcanzan para cotizarte.</p>
+        <div class="btn-row">
+          <a class="btn btn-leaf" href="cotizar.html?tipo=envases">Pedir cotización <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener"><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg> WhatsApp</a>
+        </div>
       </div>
+      <div class="foto"><img src="assets/img/origen.webp" srcset="assets/img/origen-s.webp 800w, assets/img/origen.webp 1536w" sizes="(max-width: 820px) 100vw, 40vw" width="1536" height="1024" alt="Manos sosteniendo pellets de PLA, con hojas de maíz al fondo" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
     </div>
   </div>
 </section>
@@ -265,11 +226,13 @@
 </main>
 
 <footer class="foot">
+  <svg class="foot-hoja" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 3C11.3 3 4 7.9 4 15.9c0 1.6.3 3 .9 4.2C6.2 15.3 9.9 11.4 15 9c-4.1 3-7 6.6-8.6 11.3 1 .5 2.2.7 3.6.7C17.7 21 21 13.6 21 3Z"/></svg>
   <div class="wrap">
+    <p class="foot-lema">Lo que hoy importas, <em>lo fabricamos acá.</em></p>
     <div class="foot-grid">
       <div>
         <div class="foot-marca">
-          <img src="assets/logo-bioplast.svg" alt="" width="32" height="32">
+          <img src="assets/logo-bioplast.svg" alt="" width="36" height="36">
           <b>bioplast</b>
         </div>
         <p>Fabricación nacional de piezas de plástico y bioplástico PLA. Providencia, Santiago de Chile.</p>
@@ -300,23 +263,15 @@
       </div>
     </div>
     <div class="foot-legal">
-      <span>© 2026 Bioplast Limitada. Todos los derechos reservados.</span>
-      <span><a href="politica-privacidad.html">Política de privacidad</a></span>
+      <span>© <span data-ano>2026</span> Bioplast Limitada. Todos los derechos reservados.</span>
+      <span>Las fotos marcadas como «Imagen referencial» ilustran el tipo de producto.</span>
+      <a href="politica-privacidad.html">Política de privacidad</a>
     </div>
   </div>
 </footer>
 
-<script>
-(function () {
-  var btn = document.querySelector('.nav-toggle');
-  var menu = document.getElementById('nav-links');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function () {
-    var abierto = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(abierto));
-    btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-  });
-})();
-</script>
+<a class="wsp" href="https://wa.me/56930872819" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg></a>
+
+<script src="assets/js/bioplast.js" defer></script>
 </body>
 </html>

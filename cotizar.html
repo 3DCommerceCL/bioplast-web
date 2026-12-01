@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,172 +21,174 @@
 <link rel="canonical" href="https://bio-plast.cl/cotizar.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-bioplast.svg">
 <link rel="apple-touch-icon" href="assets/favicon-bioplast.svg">
+<meta name="theme-color" content="#0E2418">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles/bioplast.css">
+
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 
 <header class="nav">
   <nav class="nav-in" aria-label="Principal">
-    <a class="nav-logo" href="index.html">
+    <a class="nav-logo" href="index.html" aria-label="Bioplast, inicio">
       <img src="assets/logo-bioplast.svg" alt="" width="34" height="34">
       <b>bioplast</b>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="fabricacion.html">Fabricación para empresas</a></li>
+      <li><a href="fabricacion.html">Fabricación</a></li>
       <li><a href="envases.html">Envases y cubiertos</a></li>
       <li><a href="materiales.html">Materiales</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html" aria-current="page">Cotizar</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html" aria-current="page">Cotizar <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
 
-<section class="hero-page">
-  <div class="wrap">
-    <p class="eyebrow">Cotización</p>
-    <h1>Cuéntanos qué pieza necesitas</h1>
-    <p class="lede">Con lo que escribas acá podemos decirte si la pieza se fabrica en Chile, con qué proceso conviene producirla y desde qué cantidad tiene sentido comercial.</p>
+<section class="page-hero solo-texto" style="padding-bottom: clamp(32px, 4vw, 48px)">
+  <div class="wrap page-hero-grid">
+    <div>
+      <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Cotizar</span></nav>
+      <p class="eyebrow" data-anim>Cotización</p>
+      <h1 data-anim style="--d:.08s">Cuéntanos qué pieza <em>necesitas.</em></h1>
+      <p class="lede" data-anim style="--d:.16s">Con lo que escribas acá te decimos si la pieza se fabrica en Chile, con qué proceso conviene y desde qué cantidad tiene sentido comercial.</p>
+    </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="grid g2" style="gap:40px; align-items:start">
+<section style="padding-top: 0">
+  <div class="wrap cotizar-grid">
 
-      <!-- ── FORMULARIO ── -->
-      <form class="form" id="form-cotizar" novalidate>
+    <form class="form" id="form-cotizar" novalidate data-anim>
+      <fieldset>
+        <legend>¿Qué necesitas?</legend>
+        <div class="opciones tres">
+          <label class="opcion"><input type="radio" name="tipo" value="Fabricación de piezas para mi empresa" data-clave="piezas" checked required><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4Z"/><path d="M12 12 4 7.4M12 12l8-4.6M12 12v9.2"/></svg>Piezas para mi empresa<small>Fabricación B2B</small></span></label>
+          <label class="opcion"><input type="radio" name="tipo" value="Envases o cubiertos de PLA" data-clave="envases" required><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21l7.5-9"/><path d="M13.5 12c2-3 5.5-5 7-3.5S20 13 17 15c-2 1.3-3.5 1-4 .5s-.6-2 .5-3.5Z"/></svg>Envases o cubiertos<small>PLA + cartón</small></span></label>
+          <label class="opcion"><input type="radio" name="tipo" value="Todavía no lo tengo claro" data-clave="nose" required><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg>Aún no lo sé<small>Lo vemos juntos</small></span></label>
+        </div>
+      </fieldset>
+
+      <div class="fila">
         <div class="campo">
-          <label for="tipo">¿Qué necesitas?</label>
-          <select id="tipo" name="tipo" required>
-            <option value="Fabricación de piezas para mi empresa">Fabricación de piezas para mi empresa</option>
-            <option value="Envases o cubiertos de PLA">Envases o cubiertos de PLA</option>
-            <option value="Todavía no lo tengo claro">Todavía no lo tengo claro</option>
-          </select>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" required>
         </div>
-
-        <div class="fila">
-          <div class="campo">
-            <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-          </div>
-          <div class="campo">
-            <label for="empresa">Empresa <span class="ayuda">(opcional)</span></label>
-            <input type="text" id="empresa" name="empresa" autocomplete="organization">
-          </div>
-        </div>
-
-        <div class="fila">
-          <div class="campo">
-            <label for="email">Correo</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-          </div>
-          <div class="campo">
-            <label for="telefono">Teléfono <span class="ayuda">(opcional)</span></label>
-            <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+56 9 ...">
-          </div>
-        </div>
-
         <div class="campo">
-          <label for="pieza">¿Qué pieza o producto es?</label>
-          <textarea id="pieza" name="pieza" required placeholder="Ej.: letras de plástico para charms, 26 modelos distintos, de unos 15 mm. Hoy las importamos desde China."></textarea>
-        </div>
-
-        <div class="fila">
-          <div class="campo">
-            <label for="cantidad">Cantidad estimada por modelo</label>
-            <select id="cantidad" name="cantidad">
-              <option value="Todavía no lo sé">Todavía no lo sé</option>
-              <option value="1 a 50 (muestra o prueba)">1 a 50 — muestra o prueba</option>
-              <option value="50 a 1.000">50 a 1.000</option>
-              <option value="1.000 a 10.000">1.000 a 10.000</option>
-              <option value="Más de 10.000">Más de 10.000</option>
-            </select>
-          </div>
-          <div class="campo">
-            <label for="origen">¿La compras importada hoy?</label>
-            <select id="origen" name="origen">
-              <option value="Sí, la importamos">Sí, la importamos</option>
-              <option value="La compramos a un importador en Chile">La compramos a un importador en Chile</option>
-              <option value="No, es un producto nuevo">No, es un producto nuevo</option>
-              <option value="No lo sé">No lo sé</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="campo">
-          <label for="plazo">¿Para cuándo la necesitas? <span class="ayuda">(opcional)</span></label>
-          <input type="text" id="plazo" name="plazo" placeholder="Ej.: muestra en dos semanas, producción en noviembre">
-        </div>
-
-        <!-- Trampa para bots: un humano nunca ve ni llena este campo. -->
-        <div class="hp" aria-hidden="true">
-          <label for="empresa-web">No llenar</label>
-          <input type="text" id="empresa-web" name="empresa-web" tabindex="-1" autocomplete="off">
-        </div>
-
-        <div class="campo">
-          <label class="chk">
-            <input type="checkbox" id="consent" name="consent" required>
-            <span>Autorizo a Bioplast a usar estos datos para responder mi solicitud, según la <a href="politica-privacidad.html">política de privacidad</a>.</span>
-          </label>
-        </div>
-
-        <button class="btn btn-primary" type="submit" style="width:100%; justify-content:center">Enviar solicitud</button>
-        <p class="form-estado" id="form-estado" role="status" aria-live="polite"></p>
-
-        <p class="muted" style="margin-top:16px">¿Prefieres mandarlo por WhatsApp? <a href="#" id="link-wsp">Enviar lo que escribiste por WhatsApp</a> — se abre el chat con el mensaje ya armado.</p>
-      </form>
-
-      <!-- ── LATERAL ── -->
-      <div>
-        <div class="card">
-          <h3>Qué nos ayuda a responderte rápido</h3>
-          <ul>
-            <li><strong>Una foto con una regla al lado.</strong> Es lo más útil de todo: da la escala real.</li>
-            <li><strong>La muestra física</strong>, si la tienes. Se puede dejar en la oficina o enviar.</li>
-            <li><strong>El plano o archivo 3D</strong>, si existe (STL, STEP, 3MF).</li>
-            <li><strong>Tu consumo real</strong>: cuántas unidades al mes o al año.</li>
-            <li><strong>Dónde va a vivir la pieza</strong>: interior, intemperie, cerca de calor, contacto con alimentos.</li>
-          </ul>
-          <p class="muted" style="margin-top:14px">Los archivos pesados mándalos por WhatsApp o correo después de enviar el formulario.</p>
-        </div>
-
-        <div class="card mt-m">
-          <h3>Contacto directo</h3>
-          <ul>
-            <li><strong>WhatsApp:</strong> <a href="https://wa.me/56930872819" target="_blank" rel="noopener">+56 9 3087 2819</a></li>
-            <li><strong>Correo:</strong> <a href="mailto:contacto@bio-plast.cl">contacto@bio-plast.cl</a></li>
-            <li><strong>Oficina:</strong> Guardia Vieja 202, of. 902, Providencia, Santiago</li>
-          </ul>
-        </div>
-
-        <div class="card card-soft mt-m">
-          <h3>Qué pasa después</h3>
-          <p>Revisamos la pieza y te respondemos con una de tres cosas: una cotización por tramos de cantidad, una propuesta de muestra previa, o la razón concreta por la que no conviene fabricarla acá. No dejamos consultas sin respuesta.</p>
+          <label for="empresa">Empresa <span class="ayuda">(opcional)</span></label>
+          <input type="text" id="empresa" name="empresa" autocomplete="organization">
         </div>
       </div>
 
-    </div>
+      <div class="fila">
+        <div class="campo">
+          <label for="email">Correo</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="campo">
+          <label for="telefono">Teléfono <span class="ayuda">(opcional)</span></label>
+          <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+56 9 ...">
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="pieza">¿Qué pieza o producto es?</label>
+        <textarea id="pieza" name="pieza" required placeholder="Ej.: letras de plástico para charms, 26 modelos distintos, de unos 15 mm. Hoy las importamos desde China."></textarea>
+      </div>
+
+      <fieldset>
+        <legend>Cantidad estimada por modelo</legend>
+        <div class="opciones cinco">
+          <label class="opcion"><input type="radio" name="cantidad" value="Todavía no lo sé" checked><span>No lo sé</span></label>
+          <label class="opcion"><input type="radio" name="cantidad" value="1 a 50 (muestra o prueba)"><span>1–50</span></label>
+          <label class="opcion"><input type="radio" name="cantidad" value="50 a 1.000"><span>50–1.000</span></label>
+          <label class="opcion"><input type="radio" name="cantidad" value="1.000 a 10.000"><span>1.000–10.000</span></label>
+          <label class="opcion"><input type="radio" name="cantidad" value="Más de 10.000"><span>+10.000</span></label>
+        </div>
+      </fieldset>
+
+      <div class="fila">
+        <div class="campo">
+          <label for="origen">¿La compras importada hoy?</label>
+          <select id="origen" name="origen">
+            <option value="Sí, la importamos">Sí, la importamos</option>
+            <option value="La compramos a un importador en Chile">La compramos a un importador en Chile</option>
+            <option value="No, es un producto nuevo">No, es un producto nuevo</option>
+            <option value="No lo sé">No lo sé</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="plazo">¿Para cuándo? <span class="ayuda">(opcional)</span></label>
+          <input type="text" id="plazo" name="plazo" placeholder="Ej.: muestra en dos semanas">
+        </div>
+      </div>
+
+      <!-- Trampa para bots: un humano nunca ve ni llena este campo. -->
+      <div class="hp" aria-hidden="true">
+        <label for="empresa-web">No llenar</label>
+        <input type="text" id="empresa-web" name="empresa-web" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="campo">
+        <label class="chk">
+          <input type="checkbox" id="consent" name="consent" required>
+          <span>Autorizo a Bioplast a usar estos datos para responder mi solicitud, según la <a href="politica-privacidad.html">política de privacidad</a>.</span>
+        </label>
+      </div>
+
+      <button class="btn btn-primary" type="submit" style="width:100%">Enviar solicitud <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-estado" id="form-estado" role="status" aria-live="polite"></p>
+
+      <p class="muted mt-s">¿Prefieres WhatsApp? <a href="#" id="link-wsp">Enviar lo que escribiste por WhatsApp</a>: se abre el chat con el mensaje ya armado.</p>
+    </form>
+
+    <aside class="lado" data-anim="der">
+      <div class="card">
+        <h3>Qué nos ayuda a responderte rápido</h3>
+        <ul class="check-ilus">
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></i><span><b>Una foto con una regla al lado</b>Lo más útil de todo: da la escala real.</span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5-9-5Z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></i><span><b>La muestra física</b>Se puede dejar en la oficina o enviar.</span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4Z"/><path d="M12 12 4 7.4M12 12l8-4.6M12 12v9.2"/></svg></i><span><b>El plano o archivo 3D</b>STL, STEP o 3MF, si existe.</span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Tu consumo real</b>Cuántas unidades al mes o al año.</span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z"/><path d="M12 9v7"/></svg></i><span><b>Dónde va a vivir la pieza</b>Interior, intemperie, calor o alimentos.</span></li>
+        </ul>
+        <p class="muted mt-s">Los archivos pesados, por WhatsApp o correo después de enviar el formulario.</p>
+      </div>
+
+      <div class="card card-oscura">
+        <h3>Contacto directo</h3>
+        <ul class="contacto-lista">
+          <li><a href="https://wa.me/56930872819" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg>+56 9 3087 2819</a></li>
+          <li><a href="mailto:contacto@bio-plast.cl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contacto@bio-plast.cl</a></li>
+          <li><span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Guardia Vieja 202, of. 902, Providencia</span></li>
+        </ul>
+      </div>
+
+      <div class="card card-plana">
+        <h3>Qué pasa después</h3>
+        <p>Te respondemos con una de tres cosas: una cotización por tramos de cantidad, una propuesta de muestra previa o la razón concreta por la que no conviene fabricarla acá. No dejamos consultas sin respuesta.</p>
+      </div>
+    </aside>
+
   </div>
 </section>
 
 </main>
 
 <footer class="foot">
+  <svg class="foot-hoja" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 3C11.3 3 4 7.9 4 15.9c0 1.6.3 3 .9 4.2C6.2 15.3 9.9 11.4 15 9c-4.1 3-7 6.6-8.6 11.3 1 .5 2.2.7 3.6.7C17.7 21 21 13.6 21 3Z"/></svg>
   <div class="wrap">
+    <p class="foot-lema">Lo que hoy importas, <em>lo fabricamos acá.</em></p>
     <div class="foot-grid">
       <div>
         <div class="foot-marca">
-          <img src="assets/logo-bioplast.svg" alt="" width="32" height="32">
+          <img src="assets/logo-bioplast.svg" alt="" width="36" height="36">
           <b>bioplast</b>
         </div>
         <p>Fabricación nacional de piezas de plástico y bioplástico PLA. Providencia, Santiago de Chile.</p>
@@ -217,29 +219,23 @@
       </div>
     </div>
     <div class="foot-legal">
-      <span>© 2026 Bioplast Limitada. Todos los derechos reservados.</span>
-      <span><a href="politica-privacidad.html">Política de privacidad</a></span>
+      <span>© <span data-ano>2026</span> Bioplast Limitada. Todos los derechos reservados.</span>
+      <span>Las fotos marcadas como «Imagen referencial» ilustran el tipo de producto.</span>
+      <a href="politica-privacidad.html">Política de privacidad</a>
     </div>
   </div>
 </footer>
 
+<a class="wsp" href="https://wa.me/56930872819" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg></a>
+
+<script src="assets/js/bioplast.js" defer></script>
 <script>
 (function () {
-  var btn = document.querySelector('.nav-toggle');
-  var menu = document.getElementById('nav-links');
-  if (btn && menu) {
-    btn.addEventListener('click', function () {
-      var abierto = menu.classList.toggle('open');
-      btn.setAttribute('aria-expanded', String(abierto));
-      btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-    });
-  }
-
   // ───────────────────────────────────────────────────────────────────────
   // COMPLETAR: pegar acá la URL del webhook de n8n que recibe el lead
   // (mismo patrón que "NexoHub - Lead Diagnostico": webhook → Google Sheet
-  // + aviso por Telegram). Mientras esté vacío, el formulario NO envía a
-  // ningún servidor: cae al mensaje de WhatsApp, que sí funciona hoy.
+  // + aviso). Mientras esté vacío, el formulario NO envía a ningún
+  // servidor: cae al mensaje de WhatsApp, que sí funciona hoy.
   // ───────────────────────────────────────────────────────────────────────
   var WEBHOOK = '';
   var WSP = '56930872819';
@@ -247,6 +243,13 @@
   var form = document.getElementById('form-cotizar');
   var estado = document.getElementById('form-estado');
   if (!form) return;
+
+  // Preselección desde los botones de cada página (cotizar.html?tipo=envases).
+  var pedido = new URLSearchParams(location.search).get('tipo');
+  if (pedido) {
+    var radio = form.querySelector('input[name="tipo"][data-clave="' + pedido + '"]');
+    if (radio) radio.checked = true;
+  }
 
   function datos() {
     var d = {};
@@ -306,6 +309,7 @@
     }
 
     var boton = form.querySelector('button[type="submit"]');
+    var textoBoton = boton.innerHTML;
     boton.disabled = true;
     boton.textContent = 'Enviando…';
 
@@ -324,7 +328,7 @@
       })
       .then(function () {
         boton.disabled = false;
-        boton.textContent = 'Enviar solicitud';
+        boton.innerHTML = textoBoton;
       });
   });
 })();

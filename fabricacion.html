@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,10 +21,12 @@
 <link rel="canonical" href="https://bio-plast.cl/fabricacion.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-bioplast.svg">
 <link rel="apple-touch-icon" href="assets/favicon-bioplast.svg">
+<meta name="theme-color" content="#0E2418">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles/bioplast.css">
 
 <script type="application/ld+json">
@@ -45,270 +47,198 @@
 
 <header class="nav">
   <nav class="nav-in" aria-label="Principal">
-    <a class="nav-logo" href="index.html">
+    <a class="nav-logo" href="index.html" aria-label="Bioplast, inicio">
       <img src="assets/logo-bioplast.svg" alt="" width="34" height="34">
       <b>bioplast</b>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="fabricacion.html" aria-current="page">Fabricación para empresas</a></li>
+      <li><a href="fabricacion.html" aria-current="page">Fabricación</a></li>
       <li><a href="envases.html">Envases y cubiertos</a></li>
       <li><a href="materiales.html">Materiales</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
 
-<section class="hero-page">
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Fabricación</span></nav>
+      <p class="eyebrow" data-anim>Para importadores, marcas y agencias</p>
+      <h1 data-anim style="--d:.08s">Tu proveedor de plástico, <em>a 40 minutos de tu bodega.</em></h1>
+      <p class="lede" data-anim style="--d:.16s">Producimos en Santiago las piezas que hoy llegan en contenedor: bisutería, soportes de celular, artículos promocionales y componentes simples. Mismo producto, sin aduana y personalizable pedido a pedido.</p>
+      <div class="btn-row" data-anim style="--d:.24s">
+        <a class="btn btn-primary" href="cotizar.html?tipo=piezas">Cotizar una pieza <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#volumen">¿Desde qué cantidad conviene?</a>
+      </div>
+    </div>
+    <div class="foto" data-anim="zoom" style="--d:.12s"><img src="assets/img/impresion.webp" srcset="assets/img/impresion-s.webp 800w, assets/img/impresion.webp 1536w" sizes="(max-width: 820px) 100vw, 50vw" width="1536" height="1024" alt="Boquilla de una impresora 3D depositando una capa de PLA verde salvia" fetchpriority="high"><span class="ref">Imagen referencial</span></div>
+  </div>
+</section>
+
+<!-- ── A QUIÉN ── -->
+<section class="sec-alt">
   <div class="wrap">
-    <p class="eyebrow">Para importadores, marcas y agencias</p>
-    <h1>Tu proveedor de plástico, a 40 minutos de tu bodega</h1>
-    <p class="lede">Producimos en Santiago las piezas que hoy llegan en contenedor: bisutería, soportes de celular, artículos promocionales y componentes simples. Mismo producto, sin aduana y con la posibilidad de personalizarlo pedido a pedido.</p>
-    <div class="btn-row">
-      <a class="btn btn-leaf" href="cotizar.html">Cotizar una pieza</a>
-      <a class="btn btn-ghost" href="#volumen">¿Desde qué cantidad conviene?</a>
+    <div class="split-head">
+      <div class="sec-head" data-anim>
+        <p class="eyebrow">A quién le sirve</p>
+        <h2>Si revendes piezas de plástico, <em>este es tu caso.</em></h2>
+      </div>
+      <p class="lede" data-anim style="max-width:40ch">No vendemos al consumidor final en esta línea: trabajamos con quien compra para revender o para entregar a su propio cliente.</p>
+    </div>
+    <div class="grid g3" data-stagger>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.5 12h-11z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><h3>Importadores de bisutería y accesorios</h3><p>Letras, charms, dijes y bases que hoy obligan a comprar mil de cada modelo para tener surtido.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Importadores de merchandising</h3><p>Soportes de celular, organizadores y llaveros que las agencias piden con la marca de su cliente.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg></div><h3>Empresas con piezas propias</h3><p>Repuestos, soportes, tapas y carcasas simples que nadie fabrica en serie corta.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ── A QUIÉN LE SERVIMOS ── -->
+<!-- ── CASOS ── -->
 <section>
   <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">A quién le sirve</p>
-      <h2>Si revendes piezas de plástico, este es tu caso</h2>
-      <p>No vendemos al consumidor final en esta línea. Trabajamos con quien compra para revender o para entregar a su propio cliente.</p>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M8 18h32l-3 22H11z"/><path d="M17 18v-4a7 7 0 0 1 14 0v4"/>
-        </svg>
-        <h3>Importadores de bisutería y accesorios</h3>
-        <p>Piezas pequeñas de alta rotación —letras, charms, dijes, separadores, bases— que hoy vienen por contenedor y obligan a comprar mil de cada modelo para tener surtido.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <path d="M6 12h36v24H6z"/><path d="M14 36v6h20v-6"/><path d="M14 20h12M14 27h18"/>
-        </svg>
-        <h3>Importadores de merchandising</h3>
-        <p>Artículos promocionales que las agencias piden personalizados: soportes de celular, organizadores de escritorio, llaveros, piezas de marca. Tú vendes al por mayor, nosotros fabricamos.</p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-          <circle cx="24" cy="24" r="7"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4"/>
-        </svg>
-        <h3>Empresas con piezas propias</h3>
-        <p>Componentes, repuestos, soportes, carcasas y piezas técnicas simples que hoy se importan o se compran caro por unidad porque nadie las fabrica en serie corta.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CASOS CONCRETOS ── -->
-<section class="sec-tinted">
-  <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Ejemplos concretos</p>
-      <h2>Tres piezas que hacemos acá en vez de traerlas</h2>
+      <h2>Tres piezas que hacemos acá <em>en vez de traerlas.</em></h2>
       <p>No son categorías genéricas: son los productos que estamos produciendo y cotizando hoy.</p>
     </div>
-
-    <div class="linea">
-      <div>
+    <div class="fila-foto">
+      <div class="foto-marco" data-anim="izq"><img src="assets/img/charms.webp" srcset="assets/img/charms-s.webp 800w, assets/img/charms.webp 1024w" sizes="(max-width: 820px) 100vw, 50vw" width="1024" height="1024" alt="Letras para charms impresas en PLA con argollas doradas, sobre lino" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
+      <div data-anim="der">
         <div class="tags"><span class="tag">Bisutería</span></div>
         <h3>Letras y figuras para charms</h3>
-        <p>Piezas chicas, repetitivas y de muchos modelos distintos: justo lo que hace cara la importación, porque obligan a comprar un mínimo por cada letra y cada color.</p>
-        <ul>
-          <li>Producción en masa de piezas pequeñas, modelo por modelo</li>
-          <li>Surtido real: puedes pedir más «A» que «Ñ», en vez de un pack fijo</li>
-          <li>Colores y acabados según lo que tu cliente esté vendiendo esa temporada</li>
-          <li>Reposición rápida del modelo que se agotó, sin esperar el próximo embarque</li>
-        </ul>
-      </div>
-      <div class="linea-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g stroke="#1E5B38" stroke-width="2.2" stroke-linejoin="round">
-            <g transform="translate(40,38)">
-              <rect x="0" y="0" width="52" height="52" rx="11" fill="#EAF5DC"/><circle cx="11" cy="11" r="3.4" fill="#F3F1E9"/>
-              <text x="26" y="40" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">A</text>
-              <rect x="68" y="0" width="52" height="52" rx="11" fill="#FFFFFF"/><circle cx="79" cy="11" r="3.4" fill="#F3F1E9"/>
-              <text x="94" y="40" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">B</text>
-              <rect x="136" y="0" width="52" height="52" rx="11" fill="#EAF5DC"/><circle cx="147" cy="11" r="3.4" fill="#F3F1E9"/>
-              <text x="162" y="40" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">C</text>
-              <rect x="0" y="68" width="52" height="52" rx="11" fill="#FFFFFF"/><circle cx="11" cy="79" r="3.4" fill="#F3F1E9"/>
-              <text x="26" y="108" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">D</text>
-              <rect x="68" y="68" width="52" height="52" rx="11" fill="#EAF5DC"/><circle cx="79" cy="79" r="3.4" fill="#F3F1E9"/>
-              <text x="94" y="108" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">E</text>
-              <rect x="136" y="68" width="52" height="52" rx="11" fill="#FFFFFF"/><circle cx="147" cy="79" r="3.4" fill="#F3F1E9"/>
-              <text x="162" y="108" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" fill="#1E5B38" stroke="none">F</text>
-            </g>
-          </g>
-          <text x="26" y="196" font-family="DM Sans, sans-serif" font-size="11" fill="#838C85">Un modelo por letra, en la cantidad que necesitas</text>
-        </svg>
+        <p>Piezas chicas, repetitivas y de muchos modelos: justo lo que encarece la importación, que obliga a comprar un mínimo por letra y por color.</p>
+        <ul class="lista"><li>Surtido real: más «A» que «Ñ», no un pack fijo</li><li>Colores según lo que se vende esa temporada</li><li>Reposición del modelo agotado sin esperar el embarque</li></ul>
       </div>
     </div>
-
-    <div class="linea linea-rev">
-      <div>
-        <div class="tags"><span class="tag">Merchandising</span><span class="tag tag-leaf">PLA</span></div>
+    <div class="fila-foto rev">
+      <div class="foto-marco" data-anim="der"><img src="assets/img/soporte.webp" srcset="assets/img/soporte-s.webp 800w, assets/img/soporte.webp 1024w" sizes="(max-width: 820px) 100vw, 50vw" width="1024" height="1024" alt="Soporte de celular impreso en PLA verde bosque sobre un escritorio de madera clara" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
+      <div data-anim="izq">
+        <div class="tags"><span class="tag">Merchandising</span><span class="tag">PLA</span></div>
         <h3>Soportes de celular personalizables</h3>
-        <p>El regalo corporativo clásico, fabricado acá y en PLA. El importador lo vende al por mayor a las agencias de publicidad, que lo entregan con la marca de su cliente.</p>
-        <ul>
-          <li>Logo de la marca final integrado en la pieza, no solo pegado encima</li>
-          <li>Color a elección por pedido, sin mínimos de contenedor por color</li>
-          <li>Material de origen vegetal: argumento de venta propio para la agencia</li>
-          <li>Plazos que calzan con una campaña, no con un embarque</li>
-        </ul>
-      </div>
-      <div class="linea-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
-            <path d="M48 164h224" stroke="#DFDCD0" stroke-width="3"/>
-            <path d="M80 164h92"/>
-            <path d="M96 164l52-84a9 9 0 0 1 14 0l10 16"/>
-            <rect x="106" y="70" width="58" height="76" rx="8" transform="rotate(-14 135 108)" fill="#EAF5DC"/>
-            <rect x="196" y="112" width="44" height="52" rx="7" fill="#FFFFFF"/>
-            <path d="M206 128h24M206 140h16"/>
-          </g>
-          <text x="26" y="196" font-family="DM Sans, sans-serif" font-size="11" fill="#838C85">Soporte en PLA con el logo del cliente grabado</text>
-        </svg>
+        <p>El regalo corporativo clásico, hecho acá. El importador lo vende a las agencias, que lo entregan con la marca de su cliente.</p>
+        <ul class="lista"><li>Logo integrado en la pieza, no pegado encima</li><li>Color por pedido, sin mínimo por color</li><li>Material de origen vegetal: un argumento propio para la agencia</li><li>Plazos que calzan con una campaña, no con un embarque</li></ul>
       </div>
     </div>
-
-    <div class="linea">
-      <div>
+    <div class="fila-foto">
+      <div class="foto-marco" data-anim="izq"><img src="assets/img/piezas.webp" srcset="assets/img/piezas-s.webp 800w, assets/img/piezas.webp 1024w" sizes="(max-width: 820px) 100vw, 50vw" width="1024" height="1024" alt="Piezas técnicas impresas en PLA: escuadras, separadores, tapas y una carcasa, ordenadas en grilla" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
+      <div data-anim="der">
         <div class="tags"><span class="tag">Piezas simples</span></div>
-        <h3>Componentes y piezas técnicas de serie corta</h3>
-        <p>Soportes, separadores, tapas, carcasas, bases, adaptadores. Piezas sin complejidad mecánica alta que una empresa necesita en cantidades que a nadie más le interesa producir.</p>
-        <ul>
-          <li>Desde el plano, la pieza original o una foto con medidas</li>
-          <li>Series cortas sin costo de molde</li>
-          <li>Si el consumo anual crece, se evalúa pasar a inyección</li>
-        </ul>
-      </div>
-      <div class="linea-art" aria-hidden="true">
-        <svg viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
-            <rect x="52" y="58" width="96" height="96" rx="12" fill="#EAF5DC"/>
-            <circle cx="100" cy="106" r="22" fill="#F3F1E9"/>
-            <circle cx="70" cy="76" r="5"/><circle cx="130" cy="76" r="5"/>
-            <circle cx="70" cy="136" r="5"/><circle cx="130" cy="136" r="5"/>
-            <path d="M180 70h88v40h-88zM196 110v36h56v-36" fill="#FFFFFF"/>
-            <path d="M212 110v36M236 110v36"/>
-          </g>
-          <text x="26" y="196" font-family="DM Sans, sans-serif" font-size="11" fill="#838C85">Bases, soportes y tapas en la cantidad que usas</text>
-        </svg>
+        <h3>Componentes de serie corta</h3>
+        <p>Soportes, separadores, tapas, carcasas y adaptadores sin complejidad mecánica alta, en las cantidades que a nadie más le interesa producir.</p>
+        <ul class="lista"><li>Desde el plano, la pieza original o una foto con medidas</li><li>Series cortas sin costo de molde</li><li>Si el consumo anual crece, evaluamos pasar a inyección</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── VOLUMEN: 3D VS INYECCIÓN ── -->
-<section id="volumen">
+<!-- ── CALCULADORA ── -->
+<section class="sec-alt" id="volumen">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">3D o inyección</p>
-      <h2>Desde qué cantidad conviene cada proceso</h2>
-      <p>La diferencia es simple: la impresión 3D no necesita molde, así que la primera pieza es barata y la número diez mil es cara. La inyección es al revés. En algún punto se cruzan, y ese punto depende del tamaño de tu pieza.</p>
+      <h2>¿Desde qué cantidad <em>conviene cada proceso?</em></h2>
+      <p>La impresión 3D no necesita molde: la primera pieza es barata y la diez mil, cara. La inyección es al revés. Mueve la barra.</p>
     </div>
-
-    <div class="tabla-wrap">
-      <table>
-        <caption>Orientación general, no una oferta. El tramo exacto se calcula con tu pieza: una de 2 gramos y una de 60 gramos no se cruzan en el mismo número.</caption>
-        <thead>
-          <tr><th scope="col">Cantidad por modelo</th><th scope="col">Proceso recomendado</th><th scope="col">Por qué</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">1 a 50</th><td><strong>Impresión 3D</strong></td><td>Prototipo, muestra comercial o lote de prueba. Se puede corregir el diseño entre una unidad y la siguiente.</td></tr>
-          <tr><th scope="row">50 a 1.000</th><td><strong>Impresión 3D</strong></td><td>Serie corta real. Sigue sin convenir fabricar un molde, y cada modelo distinto no suma costo de herramienta.</td></tr>
-          <tr><th scope="row">1.000 a 10.000</th><td><strong>Zona de evaluación</strong></td><td>Acá se hacen los números con tu pieza. Si hay muchos modelos distintos, suele ganar 3D; si es siempre la misma, empieza a ganar inyección.</td></tr>
-          <tr><th scope="row">Más de 10.000</th><td><strong>Inyección</strong></td><td>El molde se amortiza y el costo por pieza baja fuerte. El diseño ya viene validado con las muestras impresas en 3D.</td></tr>
-        </tbody>
-      </table>
+    <div class="calc" data-calc="300" data-anim>
+      <div class="calc-panel">
+        <label for="cantidad-calc">Unidades por modelo</label>
+        <div class="calc-cant"><span data-cant>300</span><small>unidades</small></div>
+        <input class="rango" id="cantidad-calc" type="range" min="0" max="1000" step="1" value="527">
+        <div class="tramos" role="group" aria-label="Tramos de cantidad">
+          <button type="button" data-q="20" aria-pressed="false">1–50</button>
+          <button type="button" data-q="300" aria-pressed="true">50–1.000</button>
+          <button type="button" data-q="3000" aria-pressed="false">1.000–10.000</button>
+          <button type="button" data-q="25000" aria-pressed="false">+10.000</button>
+        </div>
+        <div class="calc-res" aria-live="polite">
+          <div class="proc" data-proc><i></i><span>Impresión 3D</span></div>
+          <p data-txt>Serie corta real. No conviene fabricar un molde, y cada modelo distinto no suma costo de herramienta.</p>
+        </div>
+      </div>
+      <div class="calc-graf">
+        <svg role="img" aria-label="Gráfico ilustrativo: el costo por unidad de la impresión 3D es casi constante; el de la inyección parte muy alto por el molde y baja con el volumen. Las curvas se cruzan entre mil y diez mil unidades."></svg>
+        <div class="ley"><span><i style="background:#7FBF3F"></i>Impresión 3D</span><span><i style="background:#D9A45E"></i>Inyección (con molde)</span></div>
+        <p class="graf-nota">Orientación general, no una oferta: una pieza de 2 gramos y una de 60 no se cruzan en el mismo número.</p>
+      </div>
     </div>
-
-    <div class="nota mt-m">
-      <p><strong>El camino normal es combinado.</strong> Se parte imprimiendo en 3D para validar la pieza y probar el mercado sin inmovilizar plata. Cuando el producto demuestra rotación, se hace el molde y se pasa a inyección con un diseño que ya sabes que funciona y que tu cliente ya aprobó.</p>
-      <p>Así el riesgo del molde se toma cuando ya hay venta, no antes.</p>
-    </div>
+    <div class="nota nota-verde" data-anim><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><div><p><strong>El camino normal es combinado.</strong> Se parte en 3D para validar la pieza y probar el mercado sin inmovilizar plata. Cuando el producto demuestra rotación, se hace el molde con un diseño que tu cliente ya aprobó: el riesgo del molde se toma cuando ya hay venta.</p></div></div>
   </div>
 </section>
 
 <!-- ── PERSONALIZACIÓN ── -->
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Personalización</p>
-      <h2>Lo que un contenedor no te deja hacer</h2>
-      <p>La ventaja de fabricar al lado no es solo el plazo: es que cada pedido puede salir distinto sin que eso cueste una fortuna.</p>
+    <div class="split-head">
+      <div class="sec-head" data-anim>
+        <p class="eyebrow">Personalización</p>
+        <h2>Lo que un contenedor <em>no te deja hacer.</em></h2>
+      </div>
+      <a class="link-flecha" href="index.html#disena" data-anim>Pruébalo en 3D: elige letra y color <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="grid g4">
-      <div class="card card-soft"><h3>Color</h3><p>Color por pedido, incluso por unidad dentro del mismo pedido. Sin mínimo por color.</p></div>
-      <div class="card card-soft"><h3>Logo en la pieza</h3><p>El logo del cliente final queda integrado en el modelo, en relieve o hueco, no como una calcomanía.</p></div>
-      <div class="card card-soft"><h3>Forma y medidas</h3><p>Se ajusta el diseño al uso real: otra altura, otro calce, otro agarre.</p></div>
-      <div class="card card-soft"><h3>Surtido</h3><p>Mezcla de modelos en un mismo pedido, en las cantidades que cada uno necesita.</p></div>
+    <div class="grid g4" data-stagger>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.4 0 2-1 2-2 0-.7-.4-1.1-.4-1.8 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5Z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></svg></div><h3>Color</h3><p>Por pedido, incluso por unidad. Sin mínimo por color.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14.5 8 22l4-2.2 4 2.2-1-7.5"/></svg></div><h3>Logo en la pieza</h3><p>En relieve o hueco, integrado al modelo. No es una calcomanía.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div><h3>Forma y medidas</h3><p>Otra altura, otro calce, otro agarre: el diseño se ajusta al uso.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></div><h3>Surtido</h3><p>Varios modelos en un pedido, en la cantidad que cada uno necesita.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ── CÓMO EMPEZAR ── -->
-<section>
+<section class="sec-sage">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Cómo empezar</p>
-      <h2>La primera conversación es corta</h2>
+      <h2>La primera conversación <em>es corta.</em></h2>
     </div>
-    <div class="pasos">
-      <div class="paso"><div><h3>Mándanos la pieza</h3><p>Una foto con una regla al lado, la muestra física, el plano o el archivo 3D. Cualquiera de las cuatro sirve para empezar.</p></div></div>
-      <div class="paso"><div><h3>Te decimos si es fabricable acá</h3><p>Con franqueza. Si la pieza no conviene producirla en Chile, te lo decimos en vez de hacerte perder tiempo.</p></div></div>
-      <div class="paso"><div><h3>Muestra física</h3><p>Imprimimos la pieza real. La ves, la pruebas y la muestras a tu cliente antes de comprometer producción.</p></div></div>
-      <div class="paso"><div><h3>Precio por tramos</h3><p>Cotización con precio por cantidad, plazo de entrega y el punto desde el cual conviene pasar a inyección.</p></div></div>
-      <div class="paso"><div><h3>Producción por lotes</h3><p>Entregas parciales si lo necesitas, para no inmovilizar bodega ni capital en un solo golpe.</p></div></div>
-    </div>
+    <ol class="pasos">
+      <li class="paso"><h3>Mándanos la pieza</h3><p>Foto con una regla al lado, la muestra, el plano o el archivo 3D.</p></li>
+      <li class="paso"><h3>Te decimos si se fabrica acá</h3><p>Con franqueza: si no conviene, te lo decimos en vez de hacerte perder tiempo.</p></li>
+      <li class="paso"><h3>Muestra física</h3><p>La pruebas y se la muestras a tu cliente antes de comprometer producción.</p></li>
+      <li class="paso"><h3>Precio por tramos</h3><p>Por cantidad, con plazo y el punto desde el que conviene inyectar.</p></li>
+      <li class="paso"><h3>Producción por lotes</h3><p>Entregas parciales, sin inmovilizar bodega ni capital de un golpe.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ── FAQ ── -->
-<section class="sec-tinted">
+<section class="sec-alt">
   <div class="wrap narrow">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Preguntas frecuentes</p>
-      <h2>Lo que nos preguntan antes de cotizar</h2>
+      <h2>Lo que nos preguntan <em>antes de cotizar.</em></h2>
     </div>
-    <div class="faq">
+    <div class="faq" data-anim>
       <details>
         <summary>¿Van a ser más caros que importar?</summary>
-        <p>Por unidad y en volúmenes muy grandes de una pieza estándar, probablemente sí. En series medianas, en productos personalizados y en reposiciones rápidas, normalmente no — y eso antes de contar el flete, la aduana, el capital inmovilizado y el stock que no rotó.</p>
-        <p>La respuesta honesta solo sale con tu pieza y tu volumen real sobre la mesa. Por eso cotizamos por tramos de cantidad.</p>
+        <div class="resp"><p>Por unidad y en volúmenes muy grandes de una pieza estándar, probablemente sí. En series medianas, productos personalizados y reposiciones rápidas, normalmente no, y eso antes de contar flete, aduana, capital inmovilizado y el stock que no rotó.</p><p>La respuesta honesta sale con tu pieza y tu volumen sobre la mesa. Por eso cotizamos por tramos de cantidad.</p></div>
       </details>
       <details>
         <summary>¿Cuál es el pedido mínimo?</summary>
-        <p>No trabajamos con mínimos de contenedor. En impresión 3D se puede producir desde cantidades chicas; en inyección el mínimo lo define la amortización del molde. Para cada pieza te damos el tramo desde el que el precio empieza a tener sentido comercial.</p>
+        <div class="resp"><p>No trabajamos con mínimos de contenedor. En impresión 3D se produce desde cantidades chicas; en inyección el mínimo lo define la amortización del molde. Para cada pieza te damos el tramo desde el que el precio tiene sentido.</p></div>
       </details>
       <details>
         <summary>¿Cuánto demora una muestra?</summary>
-        <p>Depende del tamaño y de si hay que modelar la pieza desde cero. Una pieza simple a partir de un archivo existente se imprime rápido; una que hay que diseñar desde una foto toma más. El plazo concreto va en la cotización.</p>
+        <div class="resp"><p>Depende del tamaño y de si hay que modelar la pieza desde cero. Una pieza simple con archivo existente se imprime rápido; una que se diseña desde una foto toma más. El plazo concreto va en la cotización.</p></div>
       </details>
       <details>
         <summary>¿Qué pasa si no tengo el archivo 3D?</summary>
-        <p>Es lo normal cuando el producto se importa. Lo modelamos nosotros a partir de la muestra física, una foto con medidas o un plano.</p>
+        <div class="resp"><p>Es lo normal cuando el producto se importa. Lo modelamos a partir de la muestra física, una foto con medidas o un plano.</p></div>
       </details>
       <details>
         <summary>¿Todo lo hacen en PLA?</summary>
-        <p>El PLA es nuestro material principal y el que tiene el argumento ambiental. No es el único posible: la elección depende de la exigencia mecánica y térmica de la pieza. Si tu producto necesita otra cosa, te lo decimos en la evaluación.</p>
+        <div class="resp"><p>El PLA es nuestro material principal y el que tiene el argumento ambiental, pero la elección depende de la exigencia mecánica y térmica de la pieza. Si tu producto necesita otra cosa, te lo decimos en la evaluación.</p></div>
       </details>
       <details>
         <summary>¿Trabajan con marca blanca?</summary>
-        <p>Sí. Si eres importador o agencia, el producto sale con tu marca o sin marca, según lo que necesites. No vendemos directamente a tus clientes.</p>
+        <div class="resp"><p>Sí. Si eres importador o agencia, el producto sale con tu marca o sin marca. No vendemos directamente a tus clientes.</p></div>
       </details>
       <details>
         <summary>¿Emiten factura?</summary>
-        <p>Sí. Bioplast Limitada, RUT 77.911.995-5, con factura electrónica.</p>
+        <div class="resp"><p>Sí. Bioplast Limitada, RUT 77.911.995-5, con factura electrónica.</p></div>
       </details>
     </div>
   </div>
@@ -316,13 +246,17 @@
 
 <section>
   <div class="wrap">
-    <div class="cta">
-      <h2>Manda la pieza y te respondemos con un plan</h2>
-      <p>Foto, muestra o plano. Te decimos si se fabrica acá, con qué proceso, desde qué cantidad y en cuánto tiempo.</p>
-      <div class="btn-row">
-        <a class="btn btn-leaf" href="cotizar.html">Cotizar una pieza</a>
-        <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <div class="cta on-dark" data-anim="zoom">
+      <div class="txt">
+        <p class="eyebrow">Cotización</p>
+        <h2>Manda la pieza y te respondemos <em>con un plan.</em></h2>
+        <p>Foto, muestra o plano. Te decimos si se fabrica acá, con qué proceso, desde qué cantidad y en cuánto tiempo.</p>
+        <div class="btn-row">
+          <a class="btn btn-leaf" href="cotizar.html?tipo=piezas">Cotizar una pieza <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener"><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg> WhatsApp</a>
+        </div>
       </div>
+      <div class="foto"><img src="assets/img/taller.webp" srcset="assets/img/taller-s.webp 800w, assets/img/taller.webp 1536w" sizes="(max-width: 820px) 100vw, 40vw" width="1536" height="1024" alt="Manos midiendo con un pie de metro una pieza recién impresa en PLA, con impresoras 3D al fondo" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
     </div>
   </div>
 </section>
@@ -330,11 +264,13 @@
 </main>
 
 <footer class="foot">
+  <svg class="foot-hoja" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 3C11.3 3 4 7.9 4 15.9c0 1.6.3 3 .9 4.2C6.2 15.3 9.9 11.4 15 9c-4.1 3-7 6.6-8.6 11.3 1 .5 2.2.7 3.6.7C17.7 21 21 13.6 21 3Z"/></svg>
   <div class="wrap">
+    <p class="foot-lema">Lo que hoy importas, <em>lo fabricamos acá.</em></p>
     <div class="foot-grid">
       <div>
         <div class="foot-marca">
-          <img src="assets/logo-bioplast.svg" alt="" width="32" height="32">
+          <img src="assets/logo-bioplast.svg" alt="" width="36" height="36">
           <b>bioplast</b>
         </div>
         <p>Fabricación nacional de piezas de plástico y bioplástico PLA. Providencia, Santiago de Chile.</p>
@@ -365,23 +301,15 @@
       </div>
     </div>
     <div class="foot-legal">
-      <span>© 2026 Bioplast Limitada. Todos los derechos reservados.</span>
-      <span><a href="politica-privacidad.html">Política de privacidad</a></span>
+      <span>© <span data-ano>2026</span> Bioplast Limitada. Todos los derechos reservados.</span>
+      <span>Las fotos marcadas como «Imagen referencial» ilustran el tipo de producto.</span>
+      <a href="politica-privacidad.html">Política de privacidad</a>
     </div>
   </div>
 </footer>
 
-<script>
-(function () {
-  var btn = document.querySelector('.nav-toggle');
-  var menu = document.getElementById('nav-links');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function () {
-    var abierto = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(abierto));
-    btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-  });
-})();
-</script>
+<a class="wsp" href="https://wa.me/56930872819" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg></a>
+
+<script src="assets/js/bioplast.js" defer></script>
 </body>
 </html>

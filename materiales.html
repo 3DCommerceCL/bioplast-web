@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,69 +21,81 @@
 <link rel="canonical" href="https://bio-plast.cl/materiales.html">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-bioplast.svg">
 <link rel="apple-touch-icon" href="assets/favicon-bioplast.svg">
+<meta name="theme-color" content="#0E2418">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles/bioplast.css">
+
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 
 <header class="nav">
   <nav class="nav-in" aria-label="Principal">
-    <a class="nav-logo" href="index.html">
+    <a class="nav-logo" href="index.html" aria-label="Bioplast, inicio">
       <img src="assets/logo-bioplast.svg" alt="" width="34" height="34">
       <b>bioplast</b>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="fabricacion.html">Fabricación para empresas</a></li>
+      <li><a href="fabricacion.html">Fabricación</a></li>
       <li><a href="envases.html">Envases y cubiertos</a></li>
       <li><a href="materiales.html" aria-current="page">Materiales</a></li>
-      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="cotizar.html">Cotizar <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
 
-<section class="hero-page">
-  <div class="wrap">
-    <p class="eyebrow">Materiales y documentación</p>
-    <h1>El PLA explicado sin adornos</h1>
-    <p class="lede">Hay mucho marketing verde dando vueltas. Esta página dice qué es el material que usamos, qué propiedades tiene medidas, qué documentos respaldan eso y en qué casos el PLA no es la respuesta.</p>
+<section class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Materiales</span></nav>
+      <p class="eyebrow" data-anim>Materiales y documentación</p>
+      <h1 data-anim style="--d:.08s">El PLA explicado <em>sin adornos.</em></h1>
+      <p class="lede" data-anim style="--d:.16s">Qué es el material que usamos, qué propiedades tiene medidas, qué documentos lo respaldan y en qué casos no es la respuesta.</p>
+      <div class="btn-row" data-anim style="--d:.24s">
+        <a class="btn btn-primary" href="#documentos">Ver documentos <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#fin-de-vida">¿Es compostable?</a>
+      </div>
+    </div>
+    <div class="foto" data-anim="zoom" style="--d:.12s"><img src="assets/img/origen.webp" srcset="assets/img/origen-s.webp 800w, assets/img/origen.webp 1536w" sizes="(max-width: 820px) 100vw, 50vw" width="1536" height="1024" alt="Manos sosteniendo pellets de PLA, con hojas de maíz al fondo" fetchpriority="high"><span class="ref">Imagen referencial</span></div>
   </div>
 </section>
 
 <!-- ── QUÉ ES ── -->
-<section>
+<section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Qué es</p>
-      <h2>Un plástico hecho de plantas, no de petróleo</h2>
-      <p>PLA es ácido poliláctico. Se produce fermentando azúcares de origen vegetal —habitualmente almidón de maíz— en vez de derivar de combustibles fósiles. Se comporta como un plástico rígido normal: se imprime, se inyecta, se mecaniza, toma color y aguanta detalle fino.</p>
+    <div class="split-head">
+      <div class="sec-head" data-anim>
+        <p class="eyebrow">Qué es</p>
+        <h2>Un plástico hecho de plantas, <em>no de petróleo.</em></h2>
+      </div>
+      <p class="lede" data-anim style="max-width:46ch">PLA es ácido poliláctico: se produce fermentando azúcares vegetales —habitualmente almidón de maíz—. Se imprime, se inyecta, toma color y aguanta detalle fino.</p>
     </div>
-
-    <div class="grid g2">
-      <div class="card">
+    <div class="grid g2" data-stagger=".12">
+      <div class="card" data-anim>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <h3>Dónde rinde bien</h3>
-        <ul>
-          <li>Piezas rígidas con buen acabado superficial y detalle</li>
-          <li>Artículos promocionales, bisutería, soportes, organizadores</li>
-          <li>Envases y utensilios de un solo uso para alimentos fríos o tibios</li>
+        <ul class="lista">
+          <li>Piezas rígidas con buen acabado y detalle</li>
+          <li>Promocionales, bisutería, soportes, organizadores</li>
+          <li>Envases y utensilios para alimentos fríos o tibios</li>
           <li>Colores sólidos y vivos, con buena reproducción de marca</li>
         </ul>
       </div>
-      <div class="card">
+      <div class="card" data-anim>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></div>
         <h3>Dónde no es la respuesta</h3>
-        <ul>
-          <li>Piezas sometidas a calor sostenido: se deforma bastante antes que otros plásticos</li>
-          <li>Piezas estructurales con flexión repetida o exigencia mecánica alta</li>
-          <li>Productos pensados para años a la intemperie</li>
-          <li>Casos donde se necesita elasticidad: el PLA es rígido, no flexible</li>
+        <ul class="lista lista-no">
+          <li>Calor sostenido: se deforma bastante antes que otros plásticos</li>
+          <li>Piezas estructurales con flexión repetida o exigencia alta</li>
+          <li>Productos para años a la intemperie</li>
+          <li>Donde se necesita elasticidad: el PLA es rígido</li>
         </ul>
       </div>
     </div>
@@ -91,147 +103,122 @@
 </section>
 
 <!-- ── PROPIEDADES ── -->
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Propiedades medidas</p>
-      <h2>Los números del material que usamos</h2>
-      <p>Valores típicos del filamento PLA+ que trabajamos habitualmente, según la ficha técnica del fabricante. Son propiedades del material, no de una pieza terminada: el resultado final también depende del diseño y del proceso.</p>
+      <h2>Los números del material <em>que usamos.</em></h2>
+      <p>Valores típicos del filamento PLA+ que trabajamos, según la ficha técnica del fabricante. Son del material, no de una pieza terminada: el resultado también depende del diseño y del proceso.</p>
     </div>
-
-    <div class="tabla-wrap">
-      <table>
-        <caption>Fuente: ficha técnica eSUN PLA+ v4.0 (nov. 2021), disponible más abajo para descarga.</caption>
-        <thead>
-          <tr><th scope="col">Propiedad</th><th scope="col">Valor típico</th><th scope="col">Método de ensayo</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Densidad</th><td>1,23 g/cm³</td><td>GB/T 1033</td></tr>
-          <tr><th scope="row">Índice de fluidez</th><td>5 (190 °C / 2,16 kg)</td><td>GB/T 3682</td></tr>
-          <tr><th scope="row">Resistencia a la tracción</th><td>63 MPa</td><td>GB/T 1040</td></tr>
-          <tr><th scope="row">Elongación a la rotura</th><td>20 %</td><td>GB/T 1040</td></tr>
-          <tr><th scope="row">Resistencia a la flexión</th><td>74 MPa</td><td>GB/T 9341</td></tr>
-          <tr><th scope="row">Módulo de flexión</th><td>1.973 MPa</td><td>GB/T 9341</td></tr>
-          <tr><th scope="row">Impacto IZOD</th><td>9 kJ/m²</td><td>GB/T 1843</td></tr>
-          <tr><th scope="row">Temperatura de deflexión térmica</th><td><strong>53 °C</strong></td><td>GB/T 1634</td></tr>
-        </tbody>
-      </table>
+    <div class="datos" data-stagger=".05">
+      <div class="dato" data-anim><span class="valor" data-contar="1.23" data-dec="2"><span class="n">1,23</span><small>g/cm³</small></span><span class="nombre">Densidad</span><span class="metodo">GB/T 1033</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="5" data-dec="0"><span class="n">5</span><small>190 °C · 2,16 kg</small></span><span class="nombre">Índice de fluidez</span><span class="metodo">GB/T 3682</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="63" data-dec="0"><span class="n">63</span><small>MPa</small></span><span class="nombre">Resistencia a la tracción</span><span class="metodo">GB/T 1040</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="20" data-dec="0"><span class="n">20</span><small>%</small></span><span class="nombre">Elongación a la rotura</span><span class="metodo">GB/T 1040</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="74" data-dec="0"><span class="n">74</span><small>MPa</small></span><span class="nombre">Resistencia a la flexión</span><span class="metodo">GB/T 9341</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="1973" data-dec="0"><span class="n">1.973</span><small>MPa</small></span><span class="nombre">Módulo de flexión</span><span class="metodo">GB/T 9341</span></div>
+      <div class="dato" data-anim><span class="valor" data-contar="9" data-dec="0"><span class="n">9</span><small>kJ/m²</small></span><span class="nombre">Impacto IZOD</span><span class="metodo">GB/T 1843</span></div>
+      <div class="dato clave" data-anim><span class="valor" data-contar="53" data-dec="0"><span class="n">53</span><small>°C</small></span><span class="nombre">Temperatura de deflexión térmica</span><span class="metodo">GB/T 1634</span></div>
     </div>
-
-    <div class="nota mt-m">
-      <p><strong>Ese 53 °C es el dato que más importa en la práctica.</strong> Significa que una pieza de PLA empieza a deformarse bastante antes que una de ABS o PP. Un auto cerrado al sol en enero puede superar esa temperatura. Si tu producto va a vivir en el tablero de un vehículo, en una vitrina con focos o cerca de una fuente de calor, hay que conversarlo antes de producir.</p>
-    </div>
+    <p class="datos-pie">Fuente: ficha técnica eSUN PLA+ v4.0 (nov. 2021), descargable más abajo.</p>
+    <div class="nota" data-anim><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z"/><path d="M12 9v7"/></svg><p><strong>Ese 53 °C es el dato que más importa en la práctica.</strong> Una pieza de PLA empieza a deformarse bastante antes que una de ABS o PP: un auto cerrado al sol en enero puede superar esa temperatura. Si tu producto va a vivir en el tablero de un vehículo, bajo focos o cerca del calor, conversémoslo antes de producir.</p></div>
   </div>
 </section>
 
-<!-- ── COMPOSTABLE ── -->
-<section>
+<!-- ── FIN DE VIDA ── -->
+<section class="sec-sage" id="fin-de-vida">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Fin de vida</p>
-      <h2>«Biodegradable» y «compostable» no son lo mismo</h2>
-      <p>Es donde más se exagera en este rubro, así que lo dejamos escrito.</p>
+      <h2>«Biodegradable» y «compostable» <em>no son lo mismo.</em></h2>
+      <p>Es donde más se exagera en este rubro, así que lo dejamos claro. Elige dónde termina una pieza de PLA:</p>
     </div>
-
-    <div class="grid g3">
-      <div class="card">
+    <div class="pestanas" data-anim>
+      <div class="pest-lista" role="tablist" aria-label="Dónde termina la pieza" aria-orientation="vertical">
+        <button type="button" role="tab" id="tab-industrial" aria-controls="panel-industrial" aria-selected="true" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V6l6-3v18z"/><path d="M7 18h2M12 18h2M17 18h1"/></svg><span>Compostaje industrial</span><span class="marca">Sí</span></button>
+        <button type="button" role="tab" id="tab-casera" aria-controls="panel-casera" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span>Compostera casera</span><span class="marca no">No</span></button>
+        <button type="button" role="tab" id="tab-mar" aria-controls="panel-mar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 19.5c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M12 3v7M9 7l3 3 3-3"/></svg><span>Basura común, calle o mar</span><span class="marca no">No</span></button>
+      </div>
+      <div class="pest-panel" role="tabpanel" id="panel-industrial" aria-labelledby="tab-industrial" tabindex="0">
+        <div class="ilus"><svg viewBox="0 0 200 120" fill="none" stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path d="M22 104V58l26 16V58l26 16V40l26-12v76Z" fill="#FFFDF8"/><path d="M14 104h172"/>
+    <path d="M34 92h8M58 92h8M82 92h8"/>
+    <path d="M118 104V78c0-10 8-16 18-16s18 6 18 16v26" fill="#E4EBDD"/>
+    <path d="M136 62c0-12 6-20 18-24-1 12-6 20-18 24Z" fill="#7FBF3F"/><path d="M136 62c-1-9-6-14-14-16 0 9 5 14 14 16Z" fill="#9AD15E"/>
+    <path d="M166 70c4-4 4-8 0-12s-4-8 0-12M178 72c4-4 4-8 0-12s-4-8 0-12" stroke="#C0643F"/></svg></div>
         <h3>Compostaje industrial</h3>
         <p>Es la condición para la que el PLA está diseñado: una planta con temperatura controlada en fase termofílica. Ahí el material se degrada en un plazo acotado.</p>
+        <p class="muted">En Chile la red de compostaje industrial todavía es limitada, y preferimos que lo sepas antes de construir una campaña encima.</p>
       </div>
-      <div class="card">
+      <div class="pest-panel" role="tabpanel" id="panel-casera" aria-labelledby="tab-casera" hidden tabindex="0">
+        <div class="ilus"><svg viewBox="0 0 200 120" fill="none" stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <path d="M14 104h172"/><path d="M60 50h80l-6 54H66Z" fill="#FFFDF8"/><path d="M54 42h92v8H54z" fill="#E4EBDD"/>
+    <path d="M72 64h56M74 78h52M76 92h48" stroke="#CFDCC6"/>
+    <path d="M84 86l22-20" stroke="#4A5A50"/><path d="M106 66c3-4 8-6 10-4s0 7-4 10c-3 2-5 1-6 0s-1-4 0-6Z" fill="#EDE6D6"/>
+    <circle cx="160" cy="34" r="16" fill="#FFFDF8"/><path d="M160 24v10l7 5"/></svg></div>
         <h3>Compostera casera</h3>
-        <p>No alcanza las temperaturas necesarias. Una pieza de PLA en una compostera doméstica puede quedarse ahí mucho tiempo prácticamente intacta.</p>
+        <p>No alcanza las temperaturas necesarias. Una pieza de PLA en una compostera doméstica puede quedarse ahí mucho tiempo, prácticamente intacta.</p>
       </div>
-      <div class="card">
+      <div class="pest-panel" role="tabpanel" id="panel-mar" aria-labelledby="tab-mar" hidden tabindex="0">
+        <div class="ilus"><svg viewBox="0 0 200 120" fill="none" stroke="#1E5B38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+    <circle cx="160" cy="28" r="12" fill="#F2E6D3" stroke="#A8743A"/>
+    <path d="M84 52h32l-4 32H88Z" fill="#EDE6D6"/><path d="M80 52h40"/>
+    <path d="M10 82c12 0 12-8 24-8s12 8 24 8 12-8 24-8 12 8 24 8 12-8 24-8 12 8 24 8 12-8 24-8" stroke="#4F87A6"/>
+    <path d="M10 98c12 0 12-8 24-8s12 8 24 8 12-8 24-8 12 8 24 8 12-8 24-8 12 8 24 8 12-8 24-8" stroke="#4F87A6" opacity=".6"/></svg></div>
         <h3>Basura común, calle o mar</h3>
         <p>No se degrada por sí solo. Un envase de PLA tirado en la playa sigue siendo basura plástica. No vendemos lo contrario.</p>
       </div>
     </div>
-
-    <div class="nota mt-m">
-      <p><strong>Entonces, ¿qué se gana?</strong> Dos cosas concretas, y no son menores: el material viene de un recurso renovable en vez de petróleo, y cuando existe la infraestructura de compostaje industrial, tiene una salida de fin de vida que el plástico convencional no tiene.</p>
-      <p>Lo que no se gana es un permiso para tirarlo donde sea. En Chile la red de compostaje industrial todavía es limitada, y preferimos que lo sepas antes de que construyas una campaña de marketing encima.</p>
-    </div>
+    <div class="nota nota-verde" data-anim><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><div><p><strong>Entonces, ¿qué se gana?</strong> Dos cosas concretas: el material viene de un recurso renovable en vez de petróleo y, donde existe compostaje industrial, tiene una salida de fin de vida que el plástico convencional no tiene.</p><p>Lo que no se gana es un permiso para tirarlo donde sea.</p></div></div>
   </div>
 </section>
 
 <!-- ── DOCUMENTOS ── -->
-<section class="sec-tinted">
+<section id="documentos">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">Documentación</p>
-      <h2>Documentos del material, disponibles para descarga</h2>
-      <p>Son informes de ensayo y fichas emitidos a nombre del fabricante del filamento que usamos. Respaldan el <em>material</em>: no son una certificación de producto terminado de Bioplast, y no los presentamos como tal.</p>
+      <h2>Documentos del material, <em>para descargar.</em></h2>
+      <p>Informes de ensayo y fichas a nombre del fabricante del filamento que usamos. Respaldan el <em>material</em>: no son una certificación de producto terminado de Bioplast, y no los presentamos como tal.</p>
     </div>
-
-    <div class="grid g2">
-      <a class="cert" href="assets/certificados/pla-ficha-tecnica.pdf" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13h6M9 17h6"/></svg>
-        <span>
-          <b>Ficha técnica PLA+ (TDS)</b>
-          <span>Propiedades físicas, mecánicas y parámetros de proceso. eSUN, v4.0, nov. 2021. PDF.</span>
-        </span>
-      </a>
-      <a class="cert" href="assets/certificados/pla-fda.pdf" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <span>
-          <b>Informe de ensayo FDA</b>
-          <span>Ensayo de laboratorio sobre el material, orientado a contacto con alimentos. 2020. PDF.</span>
-        </span>
-      </a>
-      <a class="cert" href="assets/certificados/pla-rohs.pdf" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <span>
-          <b>Informe RoHS</b>
-          <span>Resultado conforme a la directiva europea RoHS 2011/65/UE y su enmienda (UE) 2015/863. 2021. PDF.</span>
-        </span>
-      </a>
-      <a class="cert" href="assets/certificados/pla-msds.pdf" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v5M12 17.5v.5"/></svg>
-        <span>
-          <b>Hoja de seguridad (MSDS)</b>
-          <span>Información de seguridad y manipulación del material. PDF.</span>
-        </span>
-      </a>
+    <div class="grid g2" data-stagger=".08">
+      <a class="doc" href="assets/certificados/pla-ficha-tecnica.pdf" target="_blank" rel="noopener" data-anim><span class="tipo">PDF</span><span><b>Ficha técnica PLA+ (TDS)</b><span>Propiedades y parámetros de proceso · eSUN v4.0, nov. 2021</span></span><span class="bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></span></a>
+      <a class="doc" href="assets/certificados/pla-fda.pdf" target="_blank" rel="noopener" data-anim><span class="tipo">PDF</span><span><b>Informe de ensayo FDA</b><span>Ensayo del material orientado a contacto con alimentos · 2020</span></span><span class="bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></span></a>
+      <a class="doc" href="assets/certificados/pla-rohs.pdf" target="_blank" rel="noopener" data-anim><span class="tipo">PDF</span><span><b>Informe RoHS</b><span>Conforme a 2011/65/UE y su enmienda (UE) 2015/863 · 2021</span></span><span class="bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></span></a>
+      <a class="doc" href="assets/certificados/pla-msds.pdf" target="_blank" rel="noopener" data-anim><span class="tipo">PDF</span><span><b>Hoja de seguridad (MSDS)</b><span>Seguridad y manipulación del material</span></span><span class="bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></span></a>
     </div>
-
-    <p class="muted mt-m">¿Necesitas documentación específica para una licitación, una auditoría o un cliente corporativo? Escríbenos y revisamos qué se puede acreditar y qué no, caso por caso.</p>
+    <p class="muted mt-m">¿Necesitas documentación para una licitación, una auditoría o un cliente corporativo? Escríbenos y revisamos qué se puede acreditar y qué no, caso por caso.</p>
   </div>
 </section>
 
 <!-- ── OTROS MATERIALES ── -->
-<section>
+<section class="sec-alt">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head" data-anim>
       <p class="eyebrow">No todo es PLA</p>
-      <h2>Cuándo usamos otra cosa</h2>
+      <h2>Cuándo usamos <em>otra cosa.</em></h2>
     </div>
-    <div class="grid g3">
-      <div class="card">
-        <h3>Cartón</h3>
-        <p>Para fajas, estuches, mangas, tapas y separadores. Mejor superficie de impresión, menos plástico por unidad y una cadena de reciclaje que en Chile sí existe y funciona.</p>
-      </div>
-      <div class="card">
-        <h3>Otros termoplásticos</h3>
-        <p>Cuando la pieza exige resistencia térmica o mecánica que el PLA no da. Preferimos cambiar de material antes que entregar una pieza que va a fallar en uso.</p>
-      </div>
-      <div class="card">
-        <h3>Combinaciones</h3>
-        <p>Lo más frecuente: la pieza funcional en PLA y la parte de marca en cartón. Se usa menos plástico y el producto se ve mejor.</p>
-      </div>
+    <div class="grid g3" data-stagger=".1">
+      <div class="card card-kraft" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5-9-5Z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div><h3>Cartón</h3><p>Para fajas, estuches, mangas y separadores. Mejor superficie de impresión y una cadena de reciclaje que en Chile sí funciona.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg></div><h3>Otros termoplásticos</h3><p>Cuando la pieza exige resistencia térmica o mecánica que el PLA no da. Preferimos cambiar de material antes que entregar una pieza que va a fallar.</p></div>
+      <div class="card" data-anim><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div><h3>Combinaciones</h3><p>Lo más frecuente: la pieza funcional en PLA y la parte de marca en cartón. Menos plástico y mejor presentación.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec-tinted">
+<section>
   <div class="wrap">
-    <div class="cta">
-      <h2>¿Dudas si el PLA sirve para tu pieza?</h2>
-      <p>Cuéntanos dónde va a vivir el producto —temperatura, uso, duración esperada— y te decimos con franqueza si es el material correcto.</p>
-      <div class="btn-row">
-        <a class="btn btn-leaf" href="cotizar.html">Consultar por una pieza</a>
-        <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <div class="cta on-dark" data-anim="zoom">
+      <div class="txt">
+        <p class="eyebrow">Consulta</p>
+        <h2>¿Dudas si el PLA <em>sirve para tu pieza?</em></h2>
+        <p>Cuéntanos dónde va a vivir el producto —temperatura, uso, duración esperada— y te decimos con franqueza si es el material correcto.</p>
+        <div class="btn-row">
+          <a class="btn btn-leaf" href="cotizar.html">Consultar por una pieza <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/56930872819" target="_blank" rel="noopener"><svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg> WhatsApp</a>
+        </div>
       </div>
+      <div class="foto"><img src="assets/img/piezas.webp" srcset="assets/img/piezas-s.webp 800w, assets/img/piezas.webp 1024w" sizes="(max-width: 820px) 100vw, 40vw" width="1024" height="1024" alt="Piezas técnicas impresas en PLA color hueso y verde bosque" loading="lazy" decoding="async"><span class="ref">Imagen referencial</span></div>
     </div>
   </div>
 </section>
@@ -239,11 +226,13 @@
 </main>
 
 <footer class="foot">
+  <svg class="foot-hoja" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 3C11.3 3 4 7.9 4 15.9c0 1.6.3 3 .9 4.2C6.2 15.3 9.9 11.4 15 9c-4.1 3-7 6.6-8.6 11.3 1 .5 2.2.7 3.6.7C17.7 21 21 13.6 21 3Z"/></svg>
   <div class="wrap">
+    <p class="foot-lema">Lo que hoy importas, <em>lo fabricamos acá.</em></p>
     <div class="foot-grid">
       <div>
         <div class="foot-marca">
-          <img src="assets/logo-bioplast.svg" alt="" width="32" height="32">
+          <img src="assets/logo-bioplast.svg" alt="" width="36" height="36">
           <b>bioplast</b>
         </div>
         <p>Fabricación nacional de piezas de plástico y bioplástico PLA. Providencia, Santiago de Chile.</p>
@@ -274,23 +263,15 @@
       </div>
     </div>
     <div class="foot-legal">
-      <span>© 2026 Bioplast Limitada. Todos los derechos reservados.</span>
-      <span><a href="politica-privacidad.html">Política de privacidad</a></span>
+      <span>© <span data-ano>2026</span> Bioplast Limitada. Todos los derechos reservados.</span>
+      <span>Las fotos marcadas como «Imagen referencial» ilustran el tipo de producto.</span>
+      <a href="politica-privacidad.html">Política de privacidad</a>
     </div>
   </div>
 </footer>
 
-<script>
-(function () {
-  var btn = document.querySelector('.nav-toggle');
-  var menu = document.getElementById('nav-links');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function () {
-    var abierto = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(abierto));
-    btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
-  });
-})();
-</script>
+<a class="wsp" href="https://wa.me/56930872819" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.5 4.5l1.3-1.3 2 1-.5 1.8c-3.5.3-7.5-3.7-7.2-7.2L10.4 9l1 2z"/></svg></a>
+
+<script src="assets/js/bioplast.js" defer></script>
 </body>
 </html>
